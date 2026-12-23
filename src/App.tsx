@@ -9,7 +9,7 @@ const MAKE_WEBHOOK = "https://hook.eu1.make.com/98fql1pvcfa0n5oiqnbqwcvwp2umw4co
 const WA_VALIA = "34936419392";
 const PRIVACIDAD = "https://www.valdorrealestate.com/ppt/";
 // En las vistas previas (rama de Vercel, local) no se envía nada.
-const PREVIA = /-git-|^localhost$|^127\.0\.0\.1$/.test(window.location.hostname);
+const PREVIA = /^valdor-valorador-.+\.vercel\.app$|^localhost$|^127\.0\.0\.1$/.test(window.location.hostname);
 
 const SOLAR = "Solar / Terreno", LOCAL = "Local comercial", OTRO = "Otro municipio";
 const TIPOS = ["Piso", "Casa / Chalet", "Ático", "Dúplex", "Estudio", LOCAL, SOLAR];
