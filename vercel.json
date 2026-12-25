@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/dossier-marconi.pdf",
+      "destination": "https://valdor-dosieres.vercel.app/marconi.pdf",
+      "statusCode": 301
+    }
+  ]
+}
